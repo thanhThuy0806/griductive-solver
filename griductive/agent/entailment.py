@@ -1,7 +1,5 @@
 """Classify characters as CRIMINAL / INNOCENT / UNKNOWN / INCONSISTENT (Agent v1).
 
-Owner: A.
-
 Variable i is the primary variable C_i (True = Criminal). For a knowledge base KB
 given as CNF clauses:
 

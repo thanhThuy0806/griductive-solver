@@ -16,7 +16,7 @@
     | Thông báo: ACCEPTED / NOT_PROVABLE / CONTRADICTED        |
     +---------------------------------------------------------+
 
-## Chức năng 
+## Chức năng
 
 - Load: chọn 1 trong 6 puzzle (mỗi cỡ 3x3, 4x4, 5x5 có 2 màn) rồi vào chơi luôn. Restart: chơi lại màn hiện tại.
 - Auto Solve: animate từng bước giải của Agent.

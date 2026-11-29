@@ -1,4 +1,4 @@
-"""Deduction trace (Owner: A).
+"""Deduction trace.
 
 One TraceStep per deduction step: step number, active clue ids, SAT queries,
 verdict, newly revealed clue. A terminal step (cell=None) is appended when the
