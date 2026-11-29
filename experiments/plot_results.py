@@ -1,7 +1,5 @@
 """Tạo bảng tổng hợp, biểu đồ tiếng Việt, nhận xét, failure cases và limitations từ CSV thực nghiệm.
 
-Owner: B
-
 Toàn bộ kết quả chạy — bao gồm cả TIMEOUT, ERROR, STUCK và INCONSISTENT — đều được
 giữ nguyên trong mọi bảng, biểu đồ và báo cáo (không xóa bất kỳ ca lỗi/timeout nào).
 

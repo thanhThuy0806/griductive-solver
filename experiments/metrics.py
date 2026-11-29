@@ -1,6 +1,4 @@
 """Metric collection helpers for batch Griductive DPLL experiments.
-
-Owner: B
 """
 from __future__ import annotations
 

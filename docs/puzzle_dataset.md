@@ -1,4 +1,4 @@
-# Task 26 - Bộ puzzle kiểm thử 3x3, 4x4, 5x5
+# Bộ puzzle kiểm thử 3x3, 4x4, 5x5
 
 Cập nhật 23/11/2026: đã có **7/7 màn** theo phân công nhóm: 3 màn 3x3,
 3 màn 4x4 và 1 màn stress 5x5. Mẫu FACT cũ `p3x3_01.json` được giữ nguyên
@@ -24,11 +24,11 @@ trên biến ô và mở hết được bằng chứng minh từ dữ kiện cô
 
 ## Tài liệu tham khảo và cách sử dụng
 
-| Nguồn | Phần được tham khảo |
-| --- | --- |
-| [How to Play Griductive](https://knotwise.games/games/griductive/how-to-play) | Tutorial 3x3, đếm chính xác, tám hàng xóm và lộ trình mở thẻ |
-| [Griductive Strategy](https://knotwise.games/games/griductive/strategy) | Giao vùng, sử dụng hết ngân sách số lượng, kết hợp parity/count và phối hợp các clue được mở ở những thời điểm khác nhau |
-| [Tutorial tương tác](https://knotwise.games/games/griductive/tutorial) | Bàn, tên/nghề, đáp án và thẻ mở ban đầu của trường hợp tham khảo |
+| Nguồn                                                                         | Phần được tham khảo                                                                                                      |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| [How to Play Griductive](https://knotwise.games/games/griductive/how-to-play) | Tutorial 3x3, đếm chính xác, tám hàng xóm và lộ trình mở thẻ                                                             |
+| [Griductive Strategy](https://knotwise.games/games/griductive/strategy)       | Giao vùng, sử dụng hết ngân sách số lượng, kết hợp parity/count và phối hợp các clue được mở ở những thời điểm khác nhau |
+| [Tutorial tương tác](https://knotwise.games/games/griductive/tutorial)        | Bàn, tên/nghề, đáp án và thẻ mở ban đầu của trường hợp tham khảo                                                         |
 
 File [griductive_tutorial.json](puzzle_sources/griductive_tutorial.json) giữ dữ liệu
 wire gốc đã lưu trước đây, chỉ dùng để đối chiếu, không phải input của loader.
@@ -40,12 +40,12 @@ hoặc sao chép puzzle từ repository bài tập của nhóm khác.
 
 `p3x3_02.json` giữ bàn 3x3, tên/nghề, đáp án và Hugo ở B3 mở ban đầu:
 
-| Thẻ | Điều chỉnh so với tutorial |
-| --- | --- |
-| A1 Ada | Thu hẹp điều kiện mỗi hàng có ít nhất một tội phạm thành AT_LEAST 1 ở hàng 3 |
-| B1 Ben | Giữ EXACTLY 2 ở cột B; bỏ phần liên thông chưa được hỗ trợ |
-| B2 Elle | Giữ EXACTLY 2 ở cột B; bỏ FACT về chính Elle, vốn đã được chứng minh khi mở thẻ |
-| Sáu thẻ còn lại | Chuyển trực tiếp sang EXACTLY hoặc COMPARE của dự án |
+| Thẻ             | Điều chỉnh so với tutorial                                                      |
+| --------------- | ------------------------------------------------------------------------------- |
+| A1 Ada          | Thu hẹp điều kiện mỗi hàng có ít nhất một tội phạm thành AT_LEAST 1 ở hàng 3    |
+| B1 Ben          | Giữ EXACTLY 2 ở cột B; bỏ phần liên thông chưa được hỗ trợ                      |
+| B2 Elle         | Giữ EXACTLY 2 ở cột B; bỏ FACT về chính Elle, vốn đã được chứng minh khi mở thẻ |
+| Sáu thẻ còn lại | Chuyển trực tiếp sang EXACTLY hoặc COMPARE của dự án                            |
 
 Đây là thay đổi nội dung puzzle có chủ ý, không khẳng định tương đương đầy đủ
 với bản gốc. Đáp án và khả năng giải của phiên bản mới được kiểm tra riêng.
@@ -58,15 +58,15 @@ so sánh thực nghiệm; không đưa mẫu FACT vào cùng tập mà không gh
 Các tham số search trong manifest là thông tin biên soạn, không dùng khi chơi;
 JSON đã chốt là đầu vào tái lập, không sinh puzzle ngẫu nhiên lúc chạy test.
 
-| File | Trọng tâm | Thẻ mở | Lượt mở | Joint steps | Biến chính/phụ | Clauses đầy đủ |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| `p3x3_02.json` | Tutorial phỏng theo: cột rỗng, hàng xóm, số lượng còn lại | B3 | 8 | 1 | 9/0 | 229 |
-| `p3x3_03.json` | Hai ngân sách giao nhau và loại trừ nhị nguyên | A3 | 8 | 2 | 9/0 | 67 |
-| `p3x3_04.json` | Parity kết hợp so sánh vùng nghiêm ngặt | B2 | 8 | 3 | 9/0 | 66 |
-| `p4x4_01.json` | Ngân sách cột và đếm hàng xóm | A4 | 15 | 2 | 16/0 | 248 |
-| `p4x4_02.json` | Giao các vùng hàng xóm, nhiều bước phối hợp | A4 | 15 | 7 | 16/0 | 194 |
-| `p4x4_03.json` | Clue mới mở phối hợp parity và compare | A4 | 15 | 3 | 16/0 | 137 |
-| `p5x5_01.json` | Stress 25 ô, trộn đếm, parity, compare và quan hệ | A5 | 24 | 5 | 25/0 | 375 |
+| File           | Trọng tâm                                                 | Thẻ mở | Lượt mở | Joint steps | Biến chính/phụ | Clauses đầy đủ |
+| -------------- | --------------------------------------------------------- | ------ | ------: | ----------: | -------------: | -------------: |
+| `p3x3_02.json` | Tutorial phỏng theo: cột rỗng, hàng xóm, số lượng còn lại | B3     |       8 |           1 |            9/0 |            229 |
+| `p3x3_03.json` | Hai ngân sách giao nhau và loại trừ nhị nguyên            | A3     |       8 |           2 |            9/0 |             67 |
+| `p3x3_04.json` | Parity kết hợp so sánh vùng nghiêm ngặt                   | B2     |       8 |           3 |            9/0 |             66 |
+| `p4x4_01.json` | Ngân sách cột và đếm hàng xóm                             | A4     |      15 |           2 |           16/0 |            248 |
+| `p4x4_02.json` | Giao các vùng hàng xóm, nhiều bước phối hợp               | A4     |      15 |           7 |           16/0 |            194 |
+| `p4x4_03.json` | Clue mới mở phối hợp parity và compare                    | A4     |      15 |           3 |           16/0 |            137 |
+| `p5x5_01.json` | Stress 25 ô, trộn đếm, parity, compare và quan hệ         | A5     |      24 |           5 |           25/0 |            375 |
 
 `joint_steps` là số bước trong lộ trình row-major mà **không clue đã mở đơn lẻ
 nào đủ chứng minh nước đi**, ngay cả khi được dùng tất cả trạng thái công khai
@@ -84,10 +84,10 @@ Các seed/ứng viên được chọn cho bốn màn lớn: 260401/36, 260402/49
 Nhánh `feat/d-puzzle-test-set` kế thừa Engine, AgentKnowledge và công cụ kiểm
 tra brute force đã có. Lấy thêm các commit sau, giữ tác giả và ghi nguồn cherry-pick:
 
-| Commit nguồn | Nội dung |
-| --- | --- |
-| `09c2092` của Duy | PARITY/COMPARE, core/loader/projector và test; thống nhất Region.of với alias of_cell |
-| `52ffda8`, `1d02e7c` của Phong | Bộ test DPLL, pure literal, MOM và timeout |
+| Commit nguồn                   | Nội dung                                                                              |
+| ------------------------------ | ------------------------------------------------------------------------------------- |
+| `09c2092` của Duy              | PARITY/COMPARE, core/loader/projector và test; thống nhất Region.of với alias of_cell |
+| `52ffda8`, `1d02e7c` của Phong | Bộ test DPLL, pure literal, MOM và timeout                                            |
 
 Không thay LogicAgent, GUI, main.py hoặc runner thực nghiệm của thành viên khác.
 Lộ trình kiểm thử gọi EntailmentChecker qua cầu nối Engine thật; chưa phải phép

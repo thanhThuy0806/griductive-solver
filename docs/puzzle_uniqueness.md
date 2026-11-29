@@ -1,4 +1,4 @@
-# Task 27 — Kiểm tra nghiệm duy nhất bằng brute force
+# Kiểm tra nghiệm duy nhất bằng brute force
 
 Nhánh `feat/d-puzzle-uniqueness-bruteforce`, đã đồng bộ task 26 tại `424f2da`
 ngày 23/11/2026. Bộ nghiệm thu gồm đúng bảy màn trong
@@ -26,12 +26,12 @@ assert result.assignments_checked == 256
 `check_uniqueness(puzzle: Puzzle) -> UniquenessResult` yêu cầu puzzle đã qua
 loader, không sửa đầu vào. Các trạng thái ô ẩn không được dùng trong tìm nghiệm.
 
-| Trường kết quả | Ý nghĩa |
-| --- | --- |
-| `status` | `UNSAT`, `UNIQUE`, `MULTIPLE` |
-| `solutions` | Tuple chứa 0, 1 hoặc 2 ánh xạ ô → Boolean, theo thứ tự duyệt |
+| Trường kết quả        | Ý nghĩa                                                                  |
+| --------------------- | ------------------------------------------------------------------------ |
+| `status`              | `UNSAT`, `UNIQUE`, `MULTIPLE`                                            |
+| `solutions`           | Tuple chứa 0, 1 hoặc 2 ánh xạ ô → Boolean, theo thứ tự duyệt             |
 | `assignments_checked` | Số cách gán đã được kiểm tra, không tính lượt kiểm tra evaluator ban đầu |
-| `runtime_ms` | Thời gian tìm nghiệm, gồm kiểm tra evaluator ban đầu |
+| `runtime_ms`          | Thời gian tìm nghiệm, gồm kiểm tra evaluator ban đầu                     |
 
 Result là frozen dataclass; từng dictionary nghiệm vẫn có thể sửa nhưng độc lập
 với nhau và với puzzle. `MULTIPLE` chỉ chứng minh ít nhất hai nghiệm, không phải
@@ -113,15 +113,15 @@ unit clause từ status ẩn và không giới hạn số cách gán khi kết l
 Các thay đổi mới tập trung vào đồng bộ dữ liệu/phụ thuộc, bổ sung kiểm thử và
 lưu bằng chứng của lần chạy đầy đủ, bao gồm 5x5.
 
-| Puzzle | Ô chưa mở | Không gian gán | Brute force | DPLL trên biến ô |
-| --- | ---: | ---: | --- | --- |
-| `p3x3_02.json` | 8 | 256 | UNIQUE | UNIQUE, cùng đáp án |
-| `p3x3_03.json` | 8 | 256 | UNIQUE | UNIQUE, cùng đáp án |
-| `p3x3_04.json` | 8 | 256 | UNIQUE | UNIQUE, cùng đáp án |
-| `p4x4_01.json` | 15 | 32.768 | UNIQUE | UNIQUE, cùng đáp án |
-| `p4x4_02.json` | 15 | 32.768 | UNIQUE | UNIQUE, cùng đáp án |
-| `p4x4_03.json` | 15 | 32.768 | UNIQUE | UNIQUE, cùng đáp án |
-| `p5x5_01.json` | 24 | 16.777.216 | UNIQUE | UNIQUE, cùng đáp án |
+| Puzzle         | Ô chưa mở | Không gian gán | Brute force | DPLL trên biến ô    |
+| -------------- | --------: | -------------: | ----------- | ------------------- |
+| `p3x3_02.json` |         8 |            256 | UNIQUE      | UNIQUE, cùng đáp án |
+| `p3x3_03.json` |         8 |            256 | UNIQUE      | UNIQUE, cùng đáp án |
+| `p3x3_04.json` |         8 |            256 | UNIQUE      | UNIQUE, cùng đáp án |
+| `p4x4_01.json` |        15 |         32.768 | UNIQUE      | UNIQUE, cùng đáp án |
+| `p4x4_02.json` |        15 |         32.768 | UNIQUE      | UNIQUE, cùng đáp án |
+| `p4x4_03.json` |        15 |         32.768 | UNIQUE      | UNIQUE, cùng đáp án |
+| `p5x5_01.json` |        24 |     16.777.216 | UNIQUE      | UNIQUE, cùng đáp án |
 
 Mẫu regression `p3x3_01.json` cũng UNIQUE sau 256 cách gán. Các màn được kiểm
 tra bằng tất cả clue (kể cả thẻ úp) và chỉ status mở ban đầu. Không nhầm phép

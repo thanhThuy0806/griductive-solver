@@ -1,7 +1,5 @@
 """Batch-run all Griductive puzzles with DPLL and export metrics to CSV.
 
-Owner: B
-
 Usage:
     python -m experiments.run_experiments
     python -m experiments.run_experiments --ablation --output results/raw/ablation.csv

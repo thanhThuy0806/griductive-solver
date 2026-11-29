@@ -1,6 +1,4 @@
 """Extension 1: Parity clue (even/odd criminal count in a region).
-
-Owner: C (Duy)
 """
 from itertools import product
 from typing import List

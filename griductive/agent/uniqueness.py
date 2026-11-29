@@ -1,4 +1,4 @@
-"""Uniqueness check: count solutions (capped) with a SAT solver (Owner: A).
+"""Uniqueness check: count solutions (capped) with a SAT solver.
 
 A valid puzzle has exactly one complete assignment of Criminal/Innocent. This
 check is a SEPARATE tool for puzzle authors and experiments: it takes the

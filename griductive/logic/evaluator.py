@@ -1,7 +1,7 @@
 """Direct semantic evaluator: is a clue true under a complete assignment?
 
 It must NOT use the CNF encoder: it is the independent answer key that the
-encoder is checked against (Task 23).
+encoder is checked against.
 """
 from typing import Callable, Dict
 

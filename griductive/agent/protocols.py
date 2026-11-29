@@ -1,4 +1,4 @@
-"""What the Agent needs from the rest of the system (Owner: A).
+"""What the Agent needs from the rest of the system.
 
 The Agent never imports `griductive.engine`. Instead it is handed objects that
 satisfy these protocols (duck typing), so it can only see public information.

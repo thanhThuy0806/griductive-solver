@@ -1,6 +1,4 @@
 """Build KB_t = CNF(revealed clues) + unit clauses; report var/clause counts.
-
-Owner: C (Duy)
 """
 from __future__ import annotations
 

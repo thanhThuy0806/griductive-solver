@@ -1,6 +1,6 @@
-"""TEMPORARY SAT solver so Agent v1 can be developed before B finishes DPLL.
+"""TEMPORARY SAT solver so Agent can be developed before finishes DPLL.
 
-Owner: A. Delete (or keep only for tests) once `griductive/sat/dpll.py` is ready:
+Delete (or keep only for tests) once `griductive/sat/dpll.py` is ready:
 the Agent only depends on `griductive.sat.interface.SatSolver`.
 
 Naive DPLL: unit propagation + branch on the first literal of the first clause.

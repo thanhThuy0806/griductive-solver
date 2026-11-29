@@ -1,6 +1,4 @@
 """Extension 2: Compare region counts (MORE, EQUAL, LESS criminals between two regions).
-
-Owner: C (Duy)
 """
 from itertools import product
 from typing import Callable, List, Tuple
